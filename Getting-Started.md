@@ -7,7 +7,7 @@ Let's create the following folders in your Argon directory:
 * Scripts
 * Styles
 
-Let's create a CSS style in `Styles/` folder called "hdg.css" while it won't be used during this tutorial, you can certainly try it out. REMEMBER: The styles only apply to a valid HTML element like "<h1>" and not the custom one we make in this tutorial like "<Heading>"
+Let's create a CSS style in `Styles/` folder called "hdg.css" while it won't be used during this tutorial, you can certainly try it out. REMEMBER: The styles only apply to a valid HTML element like `<h1>` and not the custom one we make in this tutorial like `<Heading>`
 
 ### Creating our first element
 When building our elements, it's best that we divvy up what folder we want them in based on the composition (like an HTML document) that we have. For this, I am just gonna create a `Global` folder that will store elements we want in ALL of our compositions.
