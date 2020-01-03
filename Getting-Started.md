@@ -40,3 +40,7 @@ Let's create a composition file in our `Compositions/` folder called "Compositio
 <Heading text="HelloWorld"> 123a <Heading text="bruh.moment"> 123b </Heading> 123c</Heading>
 ```
 The first part shows what we are including, which also has a CSS file you made earlier. It also shows the source of our document body as well. Including the elements we just made with their bodies that we were working on before. 
+
+### Finishing up
+Once you're doing what you wanted to do, you can then render your changes by doing the following command after opening a command prompt and typing `Argon.exe -r Compositions/Composition1.agc outfile.html`
+Open up "outfile.html to take a gander at your changes!
